@@ -1,0 +1,84 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+
+h1, h2, h3 {
+  text-align: center;
+  color: #222;
+}
+
+
+form {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: 10px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #4a90e2;
+  border: none;
+  color: white;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #357ac9;
+}
+
+#search-input {
+  width: 50%;
+  display: block;
+  margin: 20px auto;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+
+#movie-list {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+
+.movie-item {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.movie-item h4 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.movie-item p {
+  margin: 5px 0 0;
+  color: #555;
+}
